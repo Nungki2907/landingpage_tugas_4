@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripco - Explore the World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="logo">Tripco</div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#ticket">Ticket</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#activity">Activity</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="#">Log In</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content" id="ticket" style="margin-top: -102px;">
+                <h1>Explore the whole world<br>and enjoy its beauty</h1>
+                <p>Find and write about your experiences around the world.</p>
+            </div>
+
+            <!-- SEARCH BOX -->
+            <div class="search-box" style="margin-bottom: -70px; height: 53%;">
+                <div class="search-tabs">
+                    <span class="active">Hostelry</span>
+                    <div class="tab-progress-container">
+                        <div class="tab-progress-bar"></div>
+                    </div>
+                    <span>Flights</span>
+                    <span>Bus & Shuttle</span>
+                    <span>Cars</span>
+                </div>
+                <div class="search-inputs">
+                    <div class="input-group">
+                        <label>Destination</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <input type="text" value="Bali, Indonesia">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Check-in</label>
+
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <input type="text" value="Sat, 2 Dec 2022">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Check-out</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-calendar-xmark" aria-hidden="true"></i>
+                            <input type="text" value="Sun, 3 Dec 2022">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Room & Guest</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-users" aria-hidden="true"></i>
+                            <input type="text" value="1 Room, 2 Guest">
+                        </div>
+                    </div>
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+
+                    <!-- LAST SEARCHING PROGRESS -->
+                    <div class="last-searching">
+                        <div class="last-searching-header">
+                            <i class="fas fa-history"></i>
+                            <span>Last Searching</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                        <div class="search-progress">
+                            <div class="progress-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <div>Jakarta</div>
+                                    <div class="progress-bar-mini">
+                                        <div class="progress" style="width: 65%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <div>Surabaya</div>
+                                    <div class="progress-bar-mini">
+                                        <div class="progress" style="width: 45%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <div>Bandung</div>
+                                    <div class="progress-bar-mini">
+                                        <div class="progress" style="width: 80%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- POPULAR PLACE -->
+        <section id="explore">
+            <section class="popular-section" style="padding-top: 100px;">
+                <div class="section-header">
+                    <div>
+                        <h2>Popular Place</h2>
+                        <p>Let's enjoy this heaven on earth</p>
+                    </div>
+                    <p>Many places are very famous, beautiful, clean, and will give a very deep impression to visitors
+                        and
+                        will make them come back.</p>
+                </div>
+
+                <div class="popular-grid">
+                    <div class="place-card">
+                        <div class="place-img">
+                            <img src="https://images.unsplash.com/photo-1541849546-216549ae216d?auto=format&fit=crop&w=1200&q=80"
+                                alt="Prague Castle">
+                            <div class="discount-badge">30% OFF</div>
+                        </div>
+                        <div class="place-info">
+                            <h3>Prague Castle</h3>
+                            <span><i class="fas fa-map-marker-alt"></i> Prague, Republik Ceko</span>
+                        </div>
+                    </div>
+
+                    <div class="place-card">
+                        <div class="place-img">
+                            <img src="https://res-2.cloudinary.com/jnto/image/upload/w_2064,h_1300,c_fill,f_auto,fl_lossy,q_auto/v1645708829/chiba/H_00336_001"
+                                alt="Disneyland">
+                            <div class="discount-badge">20% OFF</div>
+                        </div>
+                        <div class="place-info">
+                            <h3>Disneyland Tokyo</h3>
+                            <span><i class="fas fa-map-marker-alt"></i> Tokyo, Japan</span>
+                        </div>
+                    </div>
+
+                    <div class="place-card">
+                        <div class="place-img">
+                            <img src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                                alt="Nusa Penida">
+                            <div class="discount-badge">25% OFF</div>
+                        </div>
+                        <div class="place-info">
+                            <h3>Nusa Penida</h3>
+                            <span><i class="fas fa-map-marker-alt"></i> Bali, Indonesia</span>
+                        </div>
+                    </div>
+
+                    <div class="place-card">
+                        <div class="place-img">
+                            <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=1200&q=80"
+                                alt="Basilika">
+                            <div class="discount-badge">10% OFF</div>
+                        </div>
+                        <div class="place-info">
+                            <h3>Basilika Santo</h3>
+                            <span><i class="fas fa-map-marker-alt"></i> Venice, Italy</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SWEET MEMORIES -->
+            <section class="memories-section">
+                <div class="memories-container">
+                    <div class="memories-text">
+                        <div style="text-align:center; margin-bottom: 40px;">
+                            <h2
+                                style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: var(--text-dark);">
+                                Travel to make sweet memories</h2>
+                            <p style="color: var(--text-gray); font-size: 15px;">Find trips that fit a flexible
+                                lifestyle</p>
+                        </div>
+
+                        <ul class="number-list">
+                            <li>
+                                <div class="number-box">01</div>
+                                <div>
+                                    <h4>Find trips that fit your freedom</h4>
+                                    <p>Travelling offers freedom and flexibility, solitude and spontaneity, and privacy
+                                        and
+                                        purpose.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="number-box" style="background-color: #DFB3DF;">02</div>
+                                <div>
+                                    <h4>Get back to nature by travel</h4>
+                                    <p>The world is a playground and you can finally explore Mother Nature's inimitable
+                                        canvas.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="number-box" style="background-color: #FFC6C6;">03</div>
+                                <div>
+                                    <h4>Reignite those travel tastebuds</h4>
+                                    <p>There are infinite reasons to love travel, one of them being the food, glorious
+                                        food.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-primary" style="margin-top: 10px; display: inline-block;">Start your
+                            explore</a>
+                    </div>
+
+                    <div class="memories-img">
+                        <img src="ASSET/Gunung Bromo.jpg" alt="Mountain">
+
+                        <div class="user-badge top-left">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="User">
+                            <div>
+                                <span class="name">Kamelia Diana</span>
+                                <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                            </div>
+                        </div>
+
+                        <div class="user-badge mid-right">
+                            <img src="https://i.pravatar.cc/150?img=8" alt="User">
+                            <div>
+                                <span class="name">Haidar Adam</span>
+                                <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+
+                        <div class="user-badge bottom-left">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="User">
+                            <div>
+                                <span class="name">Joe Zefrano</span>
+                                <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EXPLORE MORE -->
+            <section class="explore-section">
+                <div class="section-header">
+                    <div>
+                        <h2>Explore more</h2>
+                        <p>Let's go on an adventure</p>
+                    </div>
+                    <p>All-inclusive vacations and flights to the Caribbean, Indonesian, and more than 1,200
+                        destinations
+                        worldwide. Let's explore now.</p>
+                </div>
+
+                <div class="explore-tabs">
+                    <div class="tab active" data-category="popular">Popular destination</div>
+                    <div class="tab" data-category="islands">Islands</div>
+                    <div class="tab" data-category="surfing">Surfing</div>
+                    <div class="tab" data-category="nature">Nation parks</div>
+                    <div class="tab" data-category="lake">Lake</div>
+                    <div class="tab" data-category="beach">Beach</div>
+                    <div class="tab" data-category="camp">Camp</div>
+                    <div
+                        style="margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-gray); cursor: pointer;">
+                        Filters <i class="fas fa-sliders-h"></i>
+                    </div>
+                </div>
+
+                <!-- POPULAR DESTINATION CARDS -->
+                <div class="category-group active" id="group-popular">
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=500&q=80"
+                                alt="Amalfi">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Amalfi Coast</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Amalfi, Italy</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$148</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=500&q=80"
+                                alt="Taj Mahal">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Taj Mahal</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Agra, India</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$140</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1675956000425-ad4fd376b54a?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Pantai Melasti">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Pantai Melasti</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Bali, Indonesia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$148</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1629569320448-a5504a24d384?q=80&w=929&auto=format&fit=crop&ixlib=rb-4.1.0"
+                                alt="Osaka">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Osaka Castle</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Osaka, Japan</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$156</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1654118153343-07b30b28860f?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0"
+                                alt="Cape">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Cape Reinga</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Northland, New Zealand</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$164</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1693149386423-2e4e264712e5?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0"
+                                alt="Wat Arun">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Wat Arun</h4>
+                                <span><i class="fas fa-map-marker-alt"></i>Bangkok, Thailand</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$172</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Extra cards for Popular -->
+                    <div class="explore-card extra-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=500&q=80"
+                                alt="Eiffel Tower">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Eiffel Tower</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Paris, France</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$167</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card extra-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=500&q=80"
+                                alt="Rome">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Colosseum</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Rome, Italy</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$152</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="explore-card extra-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&fit=crop&w=500&q=80"
+                                alt="Machu Picchu">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Machu Picchu</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Cusco, Peru</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$180</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card extra-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1694475631307-0f0a85924605?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YnVyaiUyMGtoYWxpZmF8ZW58MHx8MHx8fDA%3D"
+                                alt="Burj Khalifa">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Burj Khalifa</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Dubai, UAE</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$220</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card extra-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1678266561093-324802646fb2?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Santorini">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Santorini</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Greece</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$195</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card extra-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/flagged/photo-1552553030-837c9c2b0fac?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z3JlYXQlMjB3YWxsJTIwb2YlMjBjaGluYXxlbnwwfHwwfHx8MA%3D%3D"
+                                alt="Great Wall of China">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Great Wall of China</h4>
+                                <span><i class="fas fa-map-marker-alt"></i>Tiongkok, China</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$160</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ISLANDS CARDS -->
+                <div class="category-group" id="group-islands">
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=500&q=80"
+                                alt="Santorini">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Santorini Sunset</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Cyclades, Greece</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$189</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1698726654908-834d3a5330d8?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Maldives">
+                            <div class="rating-star"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Maldives Resort</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Male, Maldives</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$299</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1581509943053-e055d5e43aa7?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Gili Islands">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Gili Islands</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Lombok, Indonesia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$125</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1596879857570-7b6b9018bcb6?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Phuket">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.7</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Phi Phi Islands</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Phuket, Thailand</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$135</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1717361054046-eda52d552736?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Fiji">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Yasawa Islands</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Fiji</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$215</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1706088843591-77d9f1fcb584?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Seychelles">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Anse Source d'Argent</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> La Digue, Seychelles</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$245</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SURFING CARDS UPDATED -->
+                <div class="category-group" id="group-surfing">
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1530870110042-98b2cb110834?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Uluwatu Surf">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Uluwatu Break</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Bali, Indonesia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/session</span>
+                                <strong>$45</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1559627755-42212e5c5fdf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3VyZmluZ3xlbnwwfHwwfHx8MA%3D%3D"
+                                alt="Pipeline Hawaii">
+                            <div class="rating-star"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Banzai Pipeline</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Oahu, Hawaii</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/session</span>
+                                <strong>$85</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1551524358-f34c0214781d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHN1cmZpbmd8ZW58MHx8MHx8fDA%3D"
+                                alt="Snapper Rocks">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Snapper Rocks</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Gold Coast, Australia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/session</span>
+                                <strong>$55</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=80"
+                                alt="Nazaré Waves">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Nazaré Big Waves</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Portugal</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/session</span>
+                                <strong>$75</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1730031713631-b1b3f8e462e6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8c3VyZmluZ3xlbnwwfHwwfHx8MA%3D%3D"
+                                alt="Tamarindo Surf">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.7</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Tamarindo Point</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Costa Rica</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/session</span>
+                                <strong>$40</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1661813583584-bbb3ac4ade09?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHN1cmZpbmd8ZW58MHx8MHx8fDA%3D"
+                                alt="Cloud 9 Siargao">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Cloud 9</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Siargao, Philippines</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/session</span>
+                                <strong>$35</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- NATION PARKS CARDS -->
+                <div class="category-group" id="group-nature">
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1694475648285-aefab04c1a77?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8eWVsbG93c3RvbmUlMjBuYXRpb25hbCUyMHBhcmt8ZW58MHx8MHx8fDA%3D"
+                                alt="Yellowstone">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Yellowstone National</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Wyoming, USA</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$35</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1661876927993-bedb3ab87208?q=80&w=1555&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Komodo">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Komodo Dragon Trek</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Flores, Indonesia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/tour</span>
+                                <strong>$95</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Banff">
+                            <div class="rating-star"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Moraine Lake</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Banff, Canada</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$25</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=500&q=80"
+                                alt="Kruger">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Safari Adventure</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Kruger, South Africa</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/day</span>
+                                <strong>$120</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1478827387698-1527781a4887?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Torres">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Torres del Paine</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Patagonia, Chile</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$45</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1589312133722-eab40c686ebb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGxpdHZpY2UlMjBsYWtlcyUyMG5hdGlvbmFsJTIwcGFya3xlbnwwfHwwfHx8MA%3D%3D"
+                                alt="Plitvice">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Plitvice Lakes</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Croatia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$38</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LAKE CARDS -->
+                <div class="category-group" id="group-lake">
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1613991613447-c4efd4964ac0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bGFrZSUyMGJsZWQlMjBpc2xhbmR8ZW58MHx8MHx8fDA%3D"
+                                alt="Lake Bled">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Lake Bled Island</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Slovenia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$65</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1624887934234-beb6002a77cf?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Lake Como">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Lake Como Cruise</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Italy</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$85</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1647970861842-594175623ab8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFrZSUyMGJhaWthbCUyMGljZXxlbnwwfHwwfHx8MA%3D%3D"
+                                alt="Lake Baikal">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Lake Baikal Ice</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Siberia, Russia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$155</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1527875569121-8d7ad01a3416?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8TGFrZSUyMExvdWlzZSUyMENhbm9lfGVufDB8fDB8fHww"
+                                alt="Lake Louise">
+                            <div class="rating-star"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Lake Louise Canoe</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Alberta, Canada</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/pax</span>
+                                <strong>$75</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1752210577266-9803080a14f3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Q3JhdGVyJTIwTGFrZSUyMFZpZXd8ZW58MHx8MHx8fDA%3D"
+                                alt="Crater Lake">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Crater Lake View</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Oregon, USA</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$30</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1667157495284-ce5148e71aea?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Lake Titicaca">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.7</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Lake Titicaca Islands</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Peru/Bolivia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/tour</span>
+                                <strong>$95</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BEACH CARDS -->
+                <div class="category-group" id="group-beach">
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1694475416337-6e68c11d7797?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Copacabana">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.7</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Copacabana Beach</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Rio, Brazil</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/day</span>
+                                <strong>$25</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1663040540324-b89eed973a38?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Whitehaven">
+                            <div class="rating-star"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Whitehaven Beach</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Whitsunday, Australia</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/tour</span>
+                                <strong>$145</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1673292359580-6debf0432b73?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z3JhY2UlMjBiYXl8ZW58MHx8MHx8fDA%3D"
+                                alt="Grace Bay">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Grace Bay Resort</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Turks & Caicos</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$285</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1706088773588-98152aabeb81?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QW5zZSUyMFNvdXJjZSUyMGQnQXJnZW50fGVufDB8fDB8fHww"
+                                alt="Anse Source">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Anse Source d'Argent</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Seychelles</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$18</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1629286520821-ca8b5b18a8c1?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Navagio">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Navagio Beach</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Zakynthos, Greece</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/boat</span>
+                                <strong>$55</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1666051637734-de3231713ed9?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Tulum">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Tulum Ruins Beach</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Mexico</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/entry</span>
+                                <strong>$42</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CAMP CARDS -->
+                <div class="category-group" id="group-camp">
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=500&q=80"
+                                alt="Yosemite">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Yosemite Valley Camp</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> California, USA</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$35</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1623228675987-57d5999f6c5b?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Dolomites">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Dolomites Hiking Camp</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Italy</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$55</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1583160218756-0c703f0420bf?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Patagonia">
+                            <div class="rating-star"><i class="fas fa-star"></i> 5.0</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Patagonia Wilderness</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Chile</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$75</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1481973964012-59a7f3225eb1?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Jasper">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Jasper Starlight Camp</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Alberta, Canada</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$48</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://plus.unsplash.com/premium_photo-1673633454471-103994dbe439?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Lake District">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.7</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Lake District Camping</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> England, UK</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$42</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explore-card">
+                        <div class="explore-img">
+                            <img src="https://images.unsplash.com/photo-1610375229632-c7158c35a537?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="Mount Fuji">
+                            <div class="rating-star"><i class="fas fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="explore-details">
+                            <div class="explore-title">
+                                <h4>Mount Fuji Base Camp</h4>
+                                <span><i class="fas fa-map-marker-alt"></i> Japan</span>
+                            </div>
+                            <div class="explore-price">
+                                <span>/night</span>
+                                <strong>$65</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 40px;">
+                    <a href="#" class="btn btn-outline" id="toggleBtn">Show more</a>
+                </div>
+            </section>
+
+            <!-- ADVENTURE SECTION -->
+            <section class="adventure-section">
+                <div class="adventure-card">
+                    <div class="section-header" style="margin-bottom: 20px;">
+                        <div>
+                            <h2>Let's go on an adventure</h2>
+                            <p>Find and book a great experience.</p>
+                        </div>
+                    </div>
+
+                    <div class="adventure-stamps">
+                        <div class="stamp-card">
+                            <div class="stamp-badge"><i class="fas fa-plane"></i></div>
+                            <div class="stamp-img">
+                                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=400&q=80"
+                                    alt="Paris">
+                            </div>
+                            <h4>PARIS</h4>
+                            <div class="location"><i class="fas fa-map-marker-alt"></i> France</div>
+                        </div>
+
+                        <div class="stamp-card">
+                            <div class="stamp-badge"><i class="fas fa-plane"></i></div>
+                            <div class="stamp-img">
+                                <img src="https://images.unsplash.com/photo-1546436836-07a91091f160?auto=format&fit=crop&w=1200&q=80"
+                                    alt="New York">
+                            </div>
+                            <h4>NEW YORK</h4>
+                            <div class="location"><i class="fas fa-map-marker-alt"></i> USA</div>
+                        </div>
+
+                        <div class="stamp-card">
+                            <div class="stamp-badge"><i class="fas fa-plane"></i></div>
+                            <div class="stamp-img">
+                                <img src="https://images.unsplash.com/photo-1729504673097-e3a1f5385f04?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0"
+                                    alt="Seoul">
+                            </div>
+                            <h4>SEOUL</h4>
+                            <div class="location"><i class="fas fa-map-marker-alt"></i> South Korea</div>
+                        </div>
+
+                        <div class="stamp-card">
+                            <div class="stamp-badge"><i class="fas fa-plane"></i></div>
+                            <div class="stamp-img">
+                                <img src="https://images.unsplash.com/photo-1569239014934-593f8152d506?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0"
+                                    alt="Bali">
+                            </div>
+                            <h4>BALI</h4>
+                            <div class="location"><i class="fas fa-map-marker-alt"></i> Indonesia</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- BOOK VIDEO -->
+        <section id="activity">
+            <div class="book-header">
+                <h2>Book tickets and go now!</h2>
+                <a href="#" class="btn btn-primary">Book now</a>
+            </div>
+
+            <div class="video-wrapper">
+                <video id="myVideo" width="100%">
+                    <source src="ASSET/laut.mp4" type="video/mp4">
+                </video>
+
+                <button id="videoBtn" onclick="toggleVideo()">▶</button>
+            </div>
+    </div>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">Tripco</div>
+                <p style="margin-top: 20px;">
+                    20 Great Peter St, Westminster,<br>London SW1P 2BU, United Kingdom
+                </p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li>About us</li>
+                    <li>Features</li>
+                    <li>News</li>
+                    <li>Plans</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li>Why Tripco</li>
+                    <li>Partner with us</li>
+                    <li>FAQ</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li>Account</li>
+                    <li>Support center</li>
+                    <li>Feedback</li>
+                    <li>Contact us</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="margin-bottom: 20px; line-height: 1.6;">Subscribe our newsletter and get exciting offers
+                </p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Enter your email address">
+                    <button class="btn btn-primary" style="width: 100%; padding: 12px;">
+                        <i class="fas fa-paper-plane" style="margin-right: 8px;"></i>Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const toggleBtn = document.getElementById('toggleBtn');
+            const extraCards = document.querySelectorAll('#group-popular .extra-card');
+            let isExpanded = false;
+
+            function toggleShowMore(show) {
+                if (toggleBtn) {
+                    toggleBtn.style.display = show ? 'inline-block' : 'none';
+                }
+            }
+
+            // Show More/Show Less hanya untuk Popular
+            if (toggleBtn) {
+                toggleBtn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    extraCards.forEach(card => {
+                        if (isExpanded) {
+                            card.classList.remove('show');
+                            setTimeout(() => { card.style.display = 'none'; }, 300);
+                        } else {
+                            card.style.display = 'flex';
+                            setTimeout(() => { card.classList.add('show'); }, 10);
+                        }
+                    });
+                    toggleBtn.textContent = isExpanded ? 'Show more' : 'Show less';
+                    isExpanded = !isExpanded;
+                });
+            }
+
+            // Filter Tabs - Switch Category Groups
+            const tabs = document.querySelectorAll(".tab");
+            const groups = document.querySelectorAll(".category-group");
+
+            tabs.forEach(tab => {
+                tab.addEventListener("click", () => {
+                    // Update active tab
+                    tabs.forEach(t => t.classList.remove("active"));
+                    tab.classList.add("active");
+
+                    const category = tab.dataset.category;
+                    const isPopular = (category === "popular");
+
+                    // Hide all groups with fade out
+                    groups.forEach(group => {
+                        group.style.opacity = "0";
+                        group.style.transform = "translateY(10px)";
+                        setTimeout(() => {
+                            group.classList.remove("active");
+                            group.style.display = "none";
+                        }, 200);
+                    });
+
+                    // Reset extra cards state if leaving Popular
+                    if (!isPopular && isExpanded) {
+                        extraCards.forEach(card => {
+                            card.classList.remove('show');
+                            card.style.display = 'none';
+                        });
+                        isExpanded = false;
+                        if (toggleBtn) toggleBtn.textContent = 'Show more';
+                    }
+
+                    // Show selected group with fade in
+                    setTimeout(() => {
+                        const targetGroup = document.getElementById(`group-${category}`);
+                        if (targetGroup) {
+                            targetGroup.style.display = "grid";
+                            setTimeout(() => {
+                                targetGroup.classList.add("active");
+                                targetGroup.style.opacity = "1";
+                                targetGroup.style.transform = "translateY(0)";
+                            }, 50);
+                        }
+                        // Show/hide Show More button
+                        toggleShowMore(isPopular);
+                    }, 200);
+                });
+            });
+
+            // Init: Show More visible for Popular
+            toggleShowMore(true);
+        });
+    </script>
+    <script>
+        const video = document.getElementById("myVideo");
+        const btn = document.getElementById("videoBtn");
+
+        let hideTimer;
+
+        function toggleVideo() {
+            if (video.paused) {
+                video.play();
+                btn.innerHTML = "❚❚";
+                startAutoHide();
+            } else {
+                video.pause();
+                btn.innerHTML = "▶";
+                showButton();
+            }
+        }
+
+        function showButton() {
+            btn.style.opacity = "1";
+            btn.style.pointerEvents = "auto";
+        }
+
+        function hideButton() {
+            btn.style.opacity = "0";
+            btn.style.pointerEvents = "none";
+        }
+
+        function startAutoHide() {
+            clearTimeout(hideTimer);
+
+            hideTimer = setTimeout(() => {
+                hideButton();
+            }, 2000);
+        }
+
+        video.addEventListener("mousemove", () => {
+            showButton();
+            startAutoHide();
+        });
+
+        video.onpause = () => {
+            showButton();
+            btn.innerHTML = "▶";
+        };
+
+
+        video.onended = () => {
+            showButton();
+            btn.innerHTML = "▶";
+        };
+    </script>
+</body>
+
+</html>
